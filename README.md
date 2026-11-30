@@ -52,7 +52,7 @@ El control Q4 quedó para el viernes 20 de noviembre (se movió desde el 13).
 | vie 20-nov | **Control Q4** | ✅ Confirmado | Amodei, *We Must Pace the Frontier* (en inglés) + tres lecturas sobre la ley de IA en Chile, de Fundación Progresa, de la Cámara y del Ministerio de Ciencia · ver [lecturas](lecturas/README.md). Se movió desde el 13-nov |
 | vie 27-nov | **Certamen 2** | ✅ Confirmado | Unidades 6 a 9 · certamen escrito, individual |
 | mar 01-dic | [**Entrega T3**](evaluaciones/tareas/tarea3_agrupar_y_separar.pdf) | ✅ Confirmado | Convergencia de k-means y regresión con vectores de soporte. Se entrega por Aula. Se movió desde el 25-nov |
-| vie 04-dic | **Presentación del proyecto + informe** | ✅ Confirmado | |
+| vie 04-dic | [**Presentación del proyecto + informe**](evaluaciones/proyecto/proyecto_parte2_presentacion_informe.pdf) | ✅ Confirmado | |
 
 ## Reglas del curso
 
@@ -154,7 +154,8 @@ En grupos, sobre un problema y datos elegidos por el grupo (se sugieren datos ch
   presenten **parten con 10 puntos de base** (escala 0 a 100) en la nota del proyecto
   y reciben retroalimentación para la entrega final.
 - **Presentación e informe**: el **4 de diciembre**. El informe debe explicar qué hace
-  el modelo, para qué sirve, dónde falla y a quién podría perjudicar.
+  el modelo, para qué sirve, dónde falla y a quién podría perjudicar. Ver el
+  [enunciado](evaluaciones/proyecto/proyecto_parte2_presentacion_informe.pdf).
 
 ## Entorno
 
